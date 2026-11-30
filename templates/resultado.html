@@ -1,0 +1,27 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resultado de inicio de sesión</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <main class="contenedor">
+        <h1>Resultado de inicio de sesión</h1>
+
+        <div class="resultado">
+            <p>{{ mensaje }}</p>
+        </div>
+
+        <a href="{{ url_for('ejercicio2') }}" class="volver">
+            Volver al ejercicio 2
+        </a>
+
+        <a href="{{ url_for('inicio') }}" class="volver">
+            Volver al menú principal
+        </a>
+    </main>
+</body>
+</html>
